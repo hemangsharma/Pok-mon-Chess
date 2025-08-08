@@ -1,7 +1,9 @@
 # Pokémon Chess
 
 A fun, interactive chess game built with HTML, CSS, and vanilla JavaScript. This project replaces traditional chess pieces with Pokémon sprites to provide a unique and engaging experience.
-
+<p align="center">
+    <img src="https://github.com/hemangsharma/Pok-mon-Chess/blob/ade649df6ec5f1a802f8fa2220dc833c9f5be6b2/2.png" style="width: 65%;">
+</p>
 
 ## Features
 
